@@ -1,0 +1,65 @@
+:root {
+
+}
+
+body {
+    margin: 0;
+    background-color: rgb(194, 0, 0);
+}
+
+.navbar-nav .nav-link.active {
+    color: rgb(228, 0, 0);
+}
+
+main {
+    min-height: 70vh;
+}
+
+.card {
+    border: 3px solid black);
+}
+
+.card-img-top {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: top;
+    padding: 1rem 1rem 0 1rem;
+}
+
+.card-body {
+    background-color: rgb(255, 231, 97);
+}
+
+.project-btn {
+    background-color: brown;
+    color: white;
+}
+
+.skills-container {
+    background-color: rgb(255, 231, 97);
+    margin: 0 .5rem;
+    padding: 1rem;
+}
+
+.fandoms-container {
+    background-color: rgb(255, 231, 97);
+    margin: 0 .5rem;
+    padding: 1rem;
+}
+
+.education-container {
+    background-color: rgb(255, 231, 97);
+    margin: 0 .5rem;
+    padding: 1rem;
+}
+
+.design-container {
+    background-color: rgb(255, 231, 97);
+    margin: 0 .5rem;
+    padding: 1rem;
+}
+
+
+.site-footer {
+    padding: 2rem 0;
+}
